@@ -20,11 +20,13 @@
 
 **AI 기반 개인화 시간 관리 서비스**
 
-`2026` · `Graduation Project` · `Backend Development`
+`2026` · `Graduation Project` · `Project Manager` · `Service Planner` · `Solo Backend Developer`
 
 ADHD 성인과 일상에서 할 일의 시작 및 시간 추정에 어려움을 겪는 사용자를 위한 스케줄러입니다. AI를 활용해 할 일을 작은 단계로 나누고, 사용자의 집중 기록을 이후의 시간 예측에 반영합니다.
 
 > 🏆 한국게임학회 우수 아이디어상 수상
+
+서비스 기획자이자 프로젝트 매니저(PM), 단독 백엔드 개발자로 참여했습니다. 서비스 요구사항 정의부터 백엔드 시스템 설계·구현, 인프라 구축 및 배포, 프로젝트 일정 관리, 교내 최종 발표까지 프로젝트 전반을 주도했습니다.
 
 **Tech Stack**
 
@@ -32,10 +34,17 @@ Java · Spring Boot · Spring Data JPA · PostgreSQL · Redis · pgvector · Doc
 
 **Responsibilities**
 
-- 서비스 요구사항에 따른 도메인 모델링 및 데이터베이스 설계
-- 할 일 관리, 집중 타이머, 개인화 시간 예측 및 리포트 API 개발
-- 외부 AI API 연동 및 개인화 데이터 처리 로직 구현
-- 통합 테스트 작성 및 서버 배포 환경 구축
+- **Service Planning** — 서비스 기획, 사용자 요구사항 분석, 핵심 기능 정의 및 서비스 정책 수립
+- **Project Management** — 프로젝트 일정 및 마일스톤 관리, 팀원 간 업무 조율, 개발 진행 상황 관리
+- **Backend Development (Solo)** — 단독 백엔드 개발자로서 서버 아키텍처 설계부터 구현, 테스트, 배포까지 전 과정 담당
+- **Domain & Database Design** — 서비스 요구사항에 따른 도메인 모델링, ERD 설계 및 데이터베이스 스키마 관리
+- **API Development** — 회원 인증, 할 일 관리, 집중 타이머, 개인화 시간 예측 및 리포트 등 서비스 전반의 API 설계 및 구현
+- **AI Integration** — 외부 LLM API 연동, 사용자별 시간 예측 및 개인화 데이터 처리 로직 설계·구현
+- **Infrastructure & DevOps** — AWS 기반 서버 인프라 구축, Docker 컨테이너 환경 구성 및 GitHub Actions 기반 CI/CD 파이프라인 구축
+- **Quality Assurance** — 통합 테스트 작성, 경계 조건 및 예외 상황 검증, 데이터 정합성 확보
+- **Technical Communication** — 프론트엔드 개발자와의 API 명세 및 서비스 정책 조율, 기술 문서 작성
+- **Final Presentation** — 교내 졸업 프로젝트 최종 발표 및 서비스 시연 구성 담당
+
 
 #### Engineering Highlights
 
