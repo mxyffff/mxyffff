@@ -1,22 +1,58 @@
 # 이다겸 | Dakyeom Lee
 
-**Backend Developer · Java & Spring Boot**
+**Backend Developer**
 
-### 정상적인 흐름뿐 아니라, 실패하는 순간까지 설계합니다.
+### 사용자의 경험과 서비스의 안정성을 함께 고민합니다.
 
-기능의 구현을 넘어, 다양한 사용 환경에서도 데이터의 정합성과 서비스의 안정성을 유지하는 백엔드를 개발하고자 합니다.
+사용자의 행동이 서버에서 어떻게 처리되고 데이터로 기록되는지, 그 과정에서 발생할 수 있는 다양한 상황을 어떻게 처리해야 하는지 고민하며 백엔드를 개발합니다.
 
 디지털미디어학과 소프트웨어학을 함께 전공하며 사용자 경험과 소프트웨어 시스템에 대한 이해를 쌓았습니다. 도메인 모델링, 데이터베이스 설계, API 개발부터 테스트 및 배포까지 서비스 개발 전반을 경험했습니다.
 
-현재는 **Data Integrity · Service Reliability · Software Architecture**에 관심을 두고 기술적 깊이를 더해가고 있습니다.
+현재는 데이터베이스의 동작 원리와 데이터 정합성, 안정적인 서비스 운영에 대해 공부하고 있습니다. 백엔드 개발을 중심으로 역량을 쌓아가면서, iOS 앱 개발에도 관심을 갖고 있습니다.
 
 [![Email](https://img.shields.io/badge/Email-rua0254%40naver.com-444444?style=flat-square&logo=maildotru&logoColor=white)](mailto:rua0254@naver.com)
 
 <br>
 
-## 01. Featured Projects
+## 01. Experience & Education
 
-### Atch! · 엣취
+### Education
+
+**서울여자대학교 · Seoul Women's University**
+
+- 디지털미디어학과 주전공
+- 소프트웨어융합학과 복수전공
+- 2022학년도 입학 · 2027년 2월 졸업예정
+
+### Activities
+
+| 활동 | 내용 |
+| :--- | :--- |
+| 멋쟁이사자처럼 14기 백엔드 운영진 | 동아리 운영 & SNS 홍보 담당 & 동아리원 모집 웹사이트 개발 & 교내 축제 안내 웹앱 개발 |
+| 멋쟁이사자처럼 13기 백엔드 | Django & Spring Boot 학습 및 연합 프로젝트 개발 |
+| 서울여자대학교 GURU2 | 해커톤 팀장 및 Android 앱 개발 |
+| 서울여자대학교 DISSION | 게임 개발 소학회 |
+| 서울여자대학교 GURU1 | Unity 게임 개발 해커톤 |
+
+<br>
+
+## 02. Awards & Certifications
+
+| Year | Achievement | Organization |
+| :--- | :--- | :--- |
+| 2026 | 🏆 우수 아이디어상 · atch! 프로젝트 논문 | 한국게임학회 |
+| 2024 | 🏆 우수상 · WeGlean | 서울여자대학교 GURU2 해커톤 |
+| 2022 | 🏆 장려상 · SWU Life | 서울여자대학교 GURU1 해커톤 |
+
+**Certification**
+
+- 정보처리기사
+
+<br>
+
+## 03. Featured Projects
+
+### atch! · 엣취
 
 **AI 기반 개인화 시간 관리 서비스**
 
@@ -34,21 +70,21 @@ Java · Spring Boot · Spring Data JPA · PostgreSQL · Redis · pgvector · Doc
 
 **Responsibilities**
 
-- **Service Planning** — 서비스 기획, 사용자 요구사항 분석, 핵심 기능 정의 및 서비스 정책 수립
-- **Project Management** — 프로젝트 일정 및 마일스톤 관리, 팀원 간 업무 조율, 개발 진행 상황 관리
-- **Backend Development (Solo)** — 단독 백엔드 개발자로서 서버 아키텍처 설계부터 구현, 테스트, 배포까지 전 과정 담당
-- **Domain & Database Design** — 서비스 요구사항에 따른 도메인 모델링, ERD 설계 및 데이터베이스 스키마 관리
-- **API Development** — 회원 인증, 할 일 관리, 집중 타이머, 개인화 시간 예측 및 리포트 등 서비스 전반의 API 설계 및 구현
-- **AI Integration** — 외부 LLM API 연동, 사용자별 시간 예측 및 개인화 데이터 처리 로직 설계·구현
-- **Infrastructure & DevOps** — AWS 기반 서버 인프라 구축, Docker 컨테이너 환경 구성 및 GitHub Actions 기반 CI/CD 파이프라인 구축
-- **Quality Assurance** — 통합 테스트 작성, 경계 조건 및 예외 상황 검증, 데이터 정합성 확보
-- **Technical Communication** — 프론트엔드 개발자와의 API 명세 및 서비스 정책 조율, 기술 문서 작성
-- **Final Presentation** — 교내 졸업 프로젝트 최종 발표 및 서비스 시연 구성 담당
+- **Service Planning** - 서비스 기획, 사용자 요구사항 분석, 핵심 기능 정의 및 서비스 정책 수립
+- **Project Management** - 프로젝트 일정 및 마일스톤 관리, 팀원 간 업무 조율, 개발 진행 상황 관리
+- **Backend Development (Solo)** - 단독 백엔드 개발자로서 서버 아키텍처 설계부터 구현, 테스트, 배포까지 전 과정 담당
+- **Domain & Database Design** - 서비스 요구사항에 따른 도메인 모델링, ERD 설계 및 데이터베이스 스키마 관리
+- **API Development** - 회원 인증, 할 일 관리, 집중 타이머, 개인화 시간 예측 및 리포트 등 서비스 전반의 API 설계 및 구현
+- **AI Integration** - 외부 LLM API 연동, 사용자별 시간 예측 및 개인화 데이터 처리 로직 설계·구현
+- **Infrastructure & DevOps** - AWS 기반 서버 인프라 구축, Docker 컨테이너 환경 구성 및 GitHub Actions 기반 CI/CD 파이프라인 구축
+- **Quality Assurance** - 통합 테스트 작성, 경계 조건 및 예외 상황 검증, 데이터 정합성 확보
+- **Technical Communication** - 프론트엔드 개발자와의 API 명세 및 서비스 정책 조율, 기술 문서 작성
+- **Final Presentation** - 교내 졸업 프로젝트 최종 발표 및 서비스 시연 구성 담당
 
 
 #### Engineering Highlights
 
-**API 멱등성(Idempotency) 확보 및 중복 데이터 생성 방지**
+**API 멱등성 확보 및 중복 데이터 생성 방지**
 
 - 동일한 저장 요청을 재전송했을 때 할 일이 중복 생성되어 완료율이 100%에서 50%로 왜곡되는 문제 발견
 - 동일한 요청에 최초 처리 결과를 반환하도록 구현하여 중복 데이터 생성 방지
@@ -78,11 +114,11 @@ Java · Spring Boot · Spring Data JPA · PostgreSQL · Redis · pgvector · Doc
 
 ---
 
-### 슈슝 · 교내 택시 동승 서비스
+### 슈슝
 
 **교내 구성원 간 택시 동승 매칭 및 요금 정산 서비스**
 
-`2025.11 – 2025.12` · `Team Project` · `Backend Development`
+`2025.11 - 2025.12` · `Team Project` · `Backend Development`
 
 같은 방향으로 이동하는 서울여자대학교 학생들이 택시 동승자를 모집하고, 실시간으로 소통하며 택시 이용 요금을 나누어 부담할 수 있는 서비스입니다.
 
@@ -94,9 +130,9 @@ Java · Spring Boot · MySQL · STOMP
 
 **Responsibilities**
 
-- **채팅** — 참여가 수락된 사용자만 메시지를 전송할 수 있도록 접근 권한을 제어하고, 이전 대화의 시간순 조회 기능 구현
-- **정산** — 동승자별 부담 금액과 납부 상태를 개별적으로 관리하는 정산 데이터 구조 및 비즈니스 로직 설계
-- **동승 후기** — 동일한 택시팟 구성원 간의 후기 작성 기능 구현 및 자기 자신에 대한 후기와 중복 후기 방지
+- **채팅** - 참여가 수락된 사용자만 메시지를 전송할 수 있도록 접근 권한을 제어하고, 이전 대화의 시간순 조회 기능 구현
+- **정산** - 동승자별 부담 금액과 납부 상태를 개별적으로 관리하는 정산 데이터 구조 및 비즈니스 로직 설계
+- **동승 후기** - 동일한 택시팟 구성원 간의 후기 작성 기능 구현 및 자기 자신에 대한 후기와 중복 후기 방지
 
 #### Engineering Highlights
 
@@ -128,11 +164,11 @@ flowchart LR
 
 ---
 
-### 14기 리크루팅 · 멋쟁이사자처럼 모집 웹서비스
+### 14기 리크루팅 · 멋쟁이사자처럼 14기 부원 모집 웹서비스
 
 **동아리 활동 소개 및 신규 구성원 모집 서비스**
 
-`2026.01 – 2026.03` · `Backend Development` · `Service Operation`
+`2026.01 - 2026.03` · `Backend Development` · `Service Operation`
 
 서울여자대학교 멋쟁이사자처럼의 활동과 연간 일정을 소개하고, 신규 구성원의 지원을 돕는 공식 모집 웹서비스입니다.
 
@@ -144,10 +180,10 @@ Java · Spring Boot · Spring Data JPA · MySQL 8 · Docker Compose
 
 **Responsibilities**
 
-- **활동 소개 API** — 섹션 ID를 기준으로 활동 카드 목록을 제공하고, 수료 조건과 회비 안내를 별도의 목록으로 구분
-- **연간 일정 API** — 행사명, 시작일, 종료일을 하나의 응답으로 구성하고 행사 시작일 기준으로 정렬
-- **예외 처리** — 조회 대상 데이터가 존재하지 않는 경우를 도메인별 오류 코드로 구분하여 처리
-- **개발 환경** — Docker Compose를 활용한 팀의 로컬 데이터베이스 환경 정리
+- **활동 소개 API** - 섹션 ID를 기준으로 활동 카드 목록을 제공하고, 수료 조건과 회비 안내를 별도의 목록으로 구분
+- **연간 일정 API** - 행사명, 시작일, 종료일을 하나의 응답으로 구성하고 행사 시작일 기준으로 정렬
+- **예외 처리** - 조회 대상 데이터가 존재하지 않는 경우를 도메인별 오류 코드로 구분하여 처리
+- **개발 환경** - Docker Compose를 활용한 팀의 로컬 데이터베이스 환경 정리
 
 #### Engineering Highlights
 
@@ -174,7 +210,7 @@ Java · Spring Boot · Spring Data JPA · MySQL 8 · Docker Compose
 
 <br>
 
-## 02. Technical Skills
+## 04. Technical Skills
 
 ### Backend
 
@@ -220,57 +256,7 @@ Java · Spring Boot · Spring Data JPA · MySQL 8 · Docker Compose
 
 <br>
 
-## 03. Engineering Interests
-
-프로젝트 개발 경험을 바탕으로 다음과 같은 기술적 주제에 관심을 두고 학습하고 있습니다.
-
-| Area | Focus |
-| :--- | :--- |
-| **Data Integrity** | 데이터 정합성, 트랜잭션, 동시성 제어 |
-| **Service Reliability** | API 멱등성, 예외 처리, 외부 시스템 장애 대응 |
-| **Software Architecture** | 도메인 모델링, 확장성과 유지보수성을 고려한 시스템 설계 |
-| **Database Engineering** | 인덱스, 쿼리 성능, 데이터베이스 내부 동작 원리 |
-| **Software Testing** | 통합 테스트, 경계 조건 및 예외 상황 검증 |
-
-<br>
-
-## 04. Experience & Education
-
-### Education
-
-**서울여자대학교 · Seoul Women's University**
-
-- 디지털미디어학과 주전공
-- 소프트웨어융합학과 복수전공
-- 2022학년도 입학 · 졸업예정
-
-### Activities
-
-| 활동 | 내용 |
-| :--- | :--- |
-| 멋쟁이사자처럼 14기 | 서울여자대학교 운영진 · 모집 웹서비스 개발 및 운영 |
-| 멋쟁이사자처럼 13기 | 백엔드 개발 트랙 및 프로젝트 활동 |
-| 서울여자대학교 GURU2 | 해커톤 팀장 및 Android 앱 개발 |
-| 서울여자대학교 DISSION | 게임 개발 소학회 |
-| 서울여자대학교 GURU1 | Unity 게임 개발 해커톤 |
-
-<br>
-
-## 05. Awards & Certifications
-
-| Year | Achievement | Organization |
-| :--- | :--- | :--- |
-| 2026 | 🏆 우수 아이디어상 · Atch! 관련 논문 | 한국게임학회 |
-| 2024 | 🏆 우수상 · WeGlean | 서울여자대학교 GURU2 해커톤 |
-| 2022 | 🏆 장려상 · SWU Life | 서울여자대학교 GURU1 해커톤 |
-
-**Certification**
-
-- 정보처리기사
-
-<br>
-
-## 06. Project Archive
+## 05. Project Archive
 
 백엔드 웹서비스를 중심으로 Android 앱과 Unity 게임 등 다양한 소프트웨어 개발을 경험했습니다.
 
@@ -281,7 +267,7 @@ Java · Spring Boot · Spring Data JPA · MySQL 8 · Docker Compose
 
 | Year | Project | Description | Stack |
 | :--- | :--- | :--- | :--- |
-| 2026 | **[Atch! · 엣취](https://github.com/Atch-SWU/Atch-BE)** · [Web App](https://atch-fe.vercel.app) | AI 기반 개인화 시간 관리 서비스 · 디지털미디어학과 졸업 프로젝트 | Java, Spring Boot |
+| 2026 | **[atch! · 엣취](https://github.com/Atch-SWU/Atch-BE)** · [Web App](https://atch-fe.vercel.app) | AI 기반 개인화 시간 관리 서비스 · 디지털미디어학과 졸업 프로젝트 | Java, Spring Boot |
 | 2026 | **[MODU](https://github.com/GongMODU/MODU-BE)** | 초보 투자자를 위한 공모주 분석 서비스 · 복수전공 졸업 프로젝트 | Backend |
 | 2026 | **14기 리크루팅** | 멋쟁이사자처럼 신규 구성원 모집 웹서비스 개발 및 운영 | Java, Spring Boot, JPA, MySQL |
 | 2025 | **[슈슝](https://darkened-ozraraptor-48a.notion.site/2c6f782ba8958005a797fbfd96bacbeb?source=copy_link)** · [Web App](https://frontend-lac-nine-20.vercel.app/) | 교내 택시 동승 서비스 · 실시간 채팅, 정산 및 후기 개발 | Java, Spring Boot, STOMP |
@@ -296,7 +282,7 @@ Java · Spring Boot · Spring Data JPA · MySQL 8 · Docker Compose
 
 <br>
 
-## 07. Problem Solving
+## 06. Problem Solving
 
 [![Solved.ac Profile](https://mazassumnida.wtf/api/generate_badge?boj=mxyffff)](https://solved.ac/mxyffff)
 
